@@ -125,7 +125,7 @@ class LocationService : Service() {
             applicationContext,
             0,
             showTaskIntent,
-            PendingIntent.FLAG_UPDATE_CURRENT
+            PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
         )
 
         val builder: Notification.Builder = Notification.Builder(applicationContext)
